@@ -27,3 +27,10 @@ La práctica interactiva guarda el número de intentos en `localStorage` del nav
 ## Personalización
 
 Edita `index.html` para cambiar textos o enlaces, y `styles.css` para ajustar colores y presentación. Mantén las rutas relativas para conservar la compatibilidad con GitHub Pages.
+
+
+## Juego interactivo de Genially
+
+- `juego-genially/index.html`: página que incorpora el juego.
+- `juego-genially/README.md`: instrucciones para publicar y compartir el recurso.
+- Desde la página principal, utiliza el enlace **Juego interactivo** para abrirlo.
