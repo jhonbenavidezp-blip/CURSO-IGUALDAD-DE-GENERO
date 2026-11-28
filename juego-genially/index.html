@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Juego interactivo de Genially para el curso virtual Igualdad de género.">
+  <title>Juego interactivo | Igualdad de género</title>
+  <style>
+    :root{--navy:#173d63;--blue:#245b88;--ink:#203040;--muted:#617080;--paper:#f5f8fa}
+    *{box-sizing:border-box}
+    body{margin:0;padding:24px;min-height:100vh;color:var(--ink);background:var(--paper);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    .page{width:min(1100px,100%);margin:0 auto}
+    .top{margin-bottom:20px;padding:clamp(22px,4vw,38px);border-radius:22px;color:#fff;background:linear-gradient(125deg,var(--navy),var(--blue))}
+    .eyebrow{margin:0 0 10px;color:#cce9df;font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    h1{margin:0 0 10px;font-size:clamp(1.7rem,4vw,2.6rem)}
+    .top p{max-width:680px;margin:0;line-height:1.65;color:#edf5fa}
+    .game-panel{position:relative;overflow:hidden;min-height:620px;padding:14px;border:1px solid #dce5eb;border-radius:20px;background:#fff;box-shadow:0 12px 34px rgba(25,54,78,.08)}
+    .container-wrapper-genially{position:relative;min-height:580px;max-width:100%;width:100%}
+    .loader-genially{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);width:80px;height:80px;pointer-events:none}
+    .genially-embed{position:relative;width:100%;min-height:580px;margin:0 auto}
+    .note{margin:16px 4px 0;color:var(--muted);font-size:.9rem;line-height:1.55}
+    .back{display:inline-flex;margin-top:20px;padding:11px 17px;border-radius:999px;color:#fff;background:var(--navy);font-weight:650;text-decoration:none}
+    .back:hover{background:var(--blue)}
+    @media(max-width:640px){body{padding:12px}.game-panel{min-height:500px;padding:6px;border-radius:14px}.container-wrapper-genially,.genially-embed{min-height:480px}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="top">
+      <p class="eyebrow">Curso virtual · Grado 11°</p>
+      <h1>Juego interactivo</h1>
+      <p>Explora el recurso, participa en el reto y pon en práctica lo aprendido durante el curso. Lee con atención las instrucciones que aparecen dentro del juego.</p>
+    </header>
+    <section class="game-panel" aria-label="Juego interactivo de Genially">
+      <div class="container-wrapper-genially" style="position: relative; min-height: 400px; max-width: 100%;">
+        <video class="loader-genially" autoplay="autoplay" loop="loop" playsinline="playsInline" muted="muted" aria-hidden="true">
+          <source src="https://static.genially.com/resources/loader-default-rebranding.mp4" type="video/mp4">
+        </video>
+        <div id="6b0b074176d0cff35b5295a1" class="genially-embed" style="margin: 0 auto; position: relative; height: auto; width: 100%;"></div>
+      </div>
+    </section>
+    <p class="note">Si el juego tarda en aparecer, espera unos segundos o vuelve a cargar la página. Se requiere conexión a internet para visualizar el contenido alojado en Genially.</p>
+    <a class="back" href="../index.html">← Volver al curso</a>
+  </main>
+  <script>
+    (function (d) {
+      var js, id = "genially-embed-js", ref = d.getElementsByTagName("script")[0];
+      if (d.getElementById(id)) { return; }
+      js = d.createElement("script");
+      js.id = id;
+      js.async = true;
+      js.src = "https://view.genially.com/static/embed/embed.js";
+      ref.parentNode.insertBefore(js, ref);
+    })(document);
+  </script>
+</body>
+</html>
