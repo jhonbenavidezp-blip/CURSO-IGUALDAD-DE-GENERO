@@ -1,0 +1,46 @@
+PROMPT MAESTRO PARA CREAR LA PÁGINA WEB DEL CURSO
+
+Actúa como diseñador instruccional, desarrollador frontend senior y especialista en experiencia de usuario para educación virtual. A partir del documento de diseño instruccional adjunto, crea un sitio web educativo completo, visualmente atractivo, accesible, responsive y listo para publicarse GRATIS en GitHub Pages.
+
+NOMBRE DEL CURSO
+“Igualdad de género: Fundamentos para la convivencia escolar y la transformación de prácticas discriminatorias”. Está dirigido a estudiantes de grado once de la Institución Educativa Antonio Nariño, San Pablo, Nariño.
+
+PROPÓSITO Y RESULTADO DE APRENDIZAJE
+El objetivo es promover la igualdad de género en la institución mediante un acuerdo de convivencia elaborado por los estudiantes. El resultado de aprendizaje es diseñar colaborativamente un acuerdo de convivencia y una campaña digital que promuevan la igualdad de género en la IE Antonio Nariño.
+
+REQUISITOS PEDAGÓGICOS
+- Respeta fielmente la información, conceptos, actividades, enlaces, criterios de evaluación y secuencia del diseño instruccional. No inventes contenidos ni cambies las instrucciones.
+- Presenta la metodología de Aprendizaje Basado en Proyectos (ABP), con enfoque constructivista y social.
+- Informa la duración total indicada: 24 horas de trabajo virtual y 72 horas de trabajo autónomo. No distribuyas esas horas por unidad si el documento no lo especifica.
+- Organiza el curso en dos unidades:
+  1. Fundamentos de la igualdad de género: sexo y género, igualdad y equidad, estereotipos, discriminación y violencia de género.
+  2. Construcción de acuerdos de convivencia y campañas digitales: análisis de casos, lenguaje, normas de convivencia y planificación/producción de mensajes digitales.
+- Cada unidad debe contener presentación, videos, material bibliográfico, foro y actividad pedagógica.
+- Conserva las instrucciones de participación, entregables, rúbricas y enlaces originales de Padlet, YouTube y lecturas.
+- La actividad de la unidad 1 es construir colaborativamente un acuerdo de convivencia: identificar tres situaciones, proponer compromisos, incluir título, propósito, mínimo cinco compromisos, responsabilidades y seguimiento; publicar el producto en Padlet y comentar el trabajo de otro equipo.
+- La actividad de la unidad 2 es crear una campaña digital basada en el acuerdo anterior. Debe incluir título, mensaje principal, compromisos, acciones para ponerlos en práctica e imágenes/recursos visuales. Los formatos permitidos son afiche, infografía o video corto. No se debe crear un acuerdo nuevo ni modificar el existente.
+- Incluye las recomendaciones de privacidad: no exponer nombres, fotografías ni datos de personas involucradas en situaciones reales. El acuerdo debe ser coherente con el manual de convivencia y no lo reemplaza.
+- Explica la evaluación: foros 20%, actividades pedagógicas 45% y actividad evaluativa del módulo 35%. Para calcular la nota final de foros y actividad pedagógica, promediar las notas de tema 1 y tema 2 y aplicar el porcentaje.
+- La evaluación del módulo se describe como un banco de 20 preguntas de selección múltiple con única respuesta; Moodle selecciona 10 aleatoriamente, hay 60 minutos y dos intentos. No presentes una práctica web externa como evaluación oficial ni afirmes que guarda notas en Moodle.
+
+DISEÑO Y EXPERIENCIA
+- Estética contemporánea, limpia y cálida, apropiada para estudiantes de grado 11.
+- Paleta sugerida: azul profundo, azul medio, verde suave, blanco y tonos neutros.
+- Tipografía legible, jerarquía clara, tarjetas, indicadores de progreso, iconografía sencilla y espacios amplios.
+- Navegación sencilla por anclas o secciones; menú adaptable a móvil.
+- Evita páginas saturadas de texto. Divide la información en bloques cortos y desplegables cuando convenga, sin eliminar contenido pedagógico importante.
+- Incluye portada con título, subtítulo, institución, propósito y datos de duración.
+- Añade ruta de aprendizaje, presentación general, unidades, recursos, actividades, evaluación y cierre motivador.
+- Los enlaces externos deben abrirse de forma segura en otra pestaña.
+- Accesibilidad básica: HTML semántico, contraste suficiente, etiquetas descriptivas, navegación por teclado y diseño responsive.
+
+REQUISITOS TÉCNICOS PARA GITHUB PAGES
+- Utiliza HTML, CSS y JavaScript vanilla. No uses backend, bases de datos, variables de entorno, npm, compilación ni dependencias obligatorias.
+- El sitio debe funcionar como sitio estático desde la raíz del repositorio y usar rutas relativas.
+- Entrega index.html como página principal, hojas CSS y scripts JS separados, y README con instrucciones de publicación.
+- Si incluyes una práctica interactiva de preguntas, aclara que es solo para autoestudio; no debe confundirse con la evaluación oficial de Moodle. Si se implementan intentos con localStorage, explica que son locales al navegador y no constituyen control seguro de intentos.
+- Verifica enlaces internos, funcionamiento del menú, vista móvil y consola sin errores.
+- Entrega todos los archivos organizados en una carpeta y un ZIP listo para descargar y subir a GitHub.
+
+ENTREGA
+Proporciona el sitio terminado, el código fuente completo, instrucciones paso a paso para publicarlo en GitHub Pages y un ZIP del proyecto. Antes de finalizar, comprueba que el ZIP incluya todos los archivos necesarios y que index.html esté en la raíz del proyecto.
